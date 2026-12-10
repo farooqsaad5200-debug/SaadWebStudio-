@@ -1,0 +1,10 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { background: #050b1f; color: #fff; overflow-x: hidden; }
+@media (min-width: 1024px) and (pointer: fine) { body.has-cursor, body.has-cursor a, body.has-cursor button { cursor: none; } }
+.bg-animated { background: linear-gradient(120deg,#050b1f,#0a1a4d,#06122e,#0b2a6b,#050b1f); background-size: 300% 300%; animation: shift 18s ease infinite; }
+@keyframes shift { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+.glass { background: rgba(255,255,255,.04); backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,.1); }
+.glow:hover { box-shadow: 0 0 0 1px rgba(47,123,255,.7), 0 0 40px rgba(47,123,255,.35); }
+.text-grad { background: linear-gradient(90deg,#fff,#7db2ff 50%,#fbb927); -webkit-background-clip: text; background-clip: text; color: transparent; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .bg-animated { animation: none; } }
